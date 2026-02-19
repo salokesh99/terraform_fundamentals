@@ -1,0 +1,38 @@
+# Local .terraform folder (contains provider binaries and module code)
+**/.terraform/*
+
+# .tfstate files contain the current state of your infrastructure.
+# These should NOT be in git because they can contain sensitive data (passwords, keys).
+# State should be stored in a "Backend" like GCS, S3, or Terraform Cloud.
+*.tfstate
+*.tfstate.*
+
+# Crash logs
+crash.log
+crash.*.log
+
+# Exclude all .tfvars files, which are used to store sensitive variable values.
+# Exception: You might want to keep a 'terraform.tfvars.example' for documentation.
+*.tfvars
+*.tfvars.json
+
+# Ignore override files
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Include the lock file (Optional but Recommended)
+# The .terraform.lock.hcl file ensures provider version consistency across machines.
+# Most teams RECOMMEND committing this file. 
+# If you want to ignore it, uncomment the line below:
+# .terraform.lock.hcl
+
+# Ignore CLI configuration files
+.terraformrc
+terraform.rc
+.terraform/*
+
+#keys
+.keys
+keys/*
